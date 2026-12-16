@@ -9,6 +9,22 @@
 
   if (!grid) return;
 
+  if (grid.childElementCount) {
+    grid.querySelectorAll('.article-cover img').forEach((img) => {
+      const coverWrap = img.closest('.article-cover');
+      if (!coverWrap) return;
+
+      const showFallback = () => {
+        img.remove();
+        coverWrap.classList.add('article-cover--fallback');
+      };
+
+      img.addEventListener('error', showFallback, { once: true });
+      if (img.complete && img.naturalWidth === 0) showFallback();
+    });
+    return;
+  }
+
   const createEl = (tag, className, text) => {
     const el = document.createElement(tag);
     if (className) el.className = className;
