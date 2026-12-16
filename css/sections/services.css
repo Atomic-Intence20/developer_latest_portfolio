@@ -1,0 +1,222 @@
+/* ============================================================
+   Services — feature panel, service tiles, process steps
+   ============================================================ */
+
+.svc {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 16px;
+}
+
+.svc-hot {
+  grid-row: span 2;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(22px, 3vw, 34px);
+  border-radius: 24px;
+  color: #fff;
+  background: radial-gradient(90% 60% at 20% 0%, var(--red-hi) 0%, transparent 70%), var(--red);
+  box-shadow: 0 30px 60px -28px color-mix(in srgb, var(--red) 70%, transparent);
+}
+
+.svc-kicker {
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  opacity: .85;
+}
+
+.svc-big {
+  margin: auto 0 0;
+  padding-top: 40px;
+  font-family: var(--display);
+  font-size: clamp(2.8rem, 5vw, 4.4rem);
+  line-height: .92;
+  text-transform: uppercase;
+}
+
+.svc-big span {
+  color: #ffd27a;
+}
+
+.svc-cta {
+  align-self: flex-start;
+  margin-top: 22px;
+  padding: 11px 18px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--red);
+  font-weight: 700;
+}
+
+.svc-tile {
+  padding: 22px;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+
+.svc-tile:last-child {
+  grid-column: span 2;
+}
+
+.svc-tile h3 {
+  margin-top: 12px;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.svc-tile p {
+  margin-top: 6px;
+  color: var(--ink-soft);
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
+.svc-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--red) 12%, transparent);
+  color: var(--red);
+  font-weight: 900;
+}
+
+.steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: clamp(28px, 4vw, 44px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps::before,
+.steps::after {
+  content: "";
+  position: absolute;
+  top: 21px;
+  left: 22px;
+  pointer-events: none;
+}
+
+.steps::before {
+  right: calc(25% - 14px);
+  height: 2px;
+  background: color-mix(in srgb, var(--red) 28%, transparent);
+  z-index: 0;
+}
+
+.steps::after {
+  width: 64px;
+  height: 4px;
+  top: 20px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent 0%, #ef4444 55%, #ff7b7b 100%);
+  box-shadow: 0 0 12px 2px rgba(239, 68, 68, .75);
+  z-index: 1;
+  animation: redSignalFlow 3.2s linear infinite;
+}
+
+.step-n {
+  position: relative;
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--red);
+  color: var(--red);
+  font-family: var(--display);
+  font-size: 1.2rem;
+  background: var(--paper);
+  animation: stepSignalPulse 3.2s ease-in-out infinite;
+}
+
+.step:nth-child(1) .step-n { animation-delay: 0s; }
+.step:nth-child(2) .step-n { animation-delay: .8s; }
+.step:nth-child(3) .step-n { animation-delay: 1.6s; }
+.step:nth-child(4) .step-n { animation-delay: 2.4s; }
+
+@keyframes redSignalFlow {
+  0% {
+    left: 22px;
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    left: calc(75% + 12px - 64px);
+    opacity: 0;
+  }
+}
+
+@keyframes stepSignalPulse {
+  0%, 24%, 100% {
+    border-color: var(--red);
+    background: var(--paper);
+    color: var(--red);
+    box-shadow: none;
+    transform: scale(1);
+  }
+  8%, 16% {
+    border-color: #ef4444;
+    background: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 6px rgba(239, 68, 68, .22), 0 0 16px rgba(239, 68, 68, .55);
+    transform: scale(1.08);
+  }
+}
+
+.step h3 {
+  margin-top: 14px;
+  font-size: 1.02rem;
+  font-weight: 800;
+}
+
+.step p {
+  margin-top: 4px;
+  color: var(--ink-soft);
+  font-size: .88rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 980px) {
+  .svc {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .svc-hot {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  .steps {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .steps::before,
+  .steps::after {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .svc,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .svc-tile:last-child {
+    grid-column: auto;
+  }
+}

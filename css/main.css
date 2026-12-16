@@ -1,0 +1,15 @@
+/* ============================================================
+   Main stylesheet — imports are ordered from base to sections
+   ============================================================ */
+
+@import url("base.css?v=43");
+@import url("components.css");
+@import url("sections/hero.css?v=24");
+@import url("sections/about.css?v=41");
+@import url("sections/services.css?v=29");
+@import url("sections/stack.css");
+@import url("sections/work.css?v=31");
+@import url("sections/now.css?v=34");
+@import url("sections/experience.css");
+@import url("sections/resume.css?v=38");
+@import url("sections/contact.css");

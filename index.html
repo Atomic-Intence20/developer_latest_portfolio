@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gyandeep Mishra — Software Development &amp; ML Engineer</title>
+  <meta name="description"
+    content="Portfolio of Gyandeep Mishra — Software Development &amp; Machine Learning Engineer building RAG systems, computer vision pipelines, and FastAPI backends.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css?v=43">
+
+  <!-- Apply the saved theme before first paint -->
+  <script src="js/theme-init.js"></script>
+</head>
+
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a class="nav-logo" href="#top">Gyandeep<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#stack">Stack</a>
+      <a href="#work">Work</a>
+      <a href="#now">Writing</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-end">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2" />
+          <path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4" />
+        </svg>
+      </button>
+      <a class="nav-cta" href="#resume">Résumé</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ SKY HERO ============ -->
+    <section class="sky" id="top">
+      <div class="sky-stage">
+        <div class="grassland-stage" aria-hidden="true">
+          <img class="grass-frame is-base" src="assets/grassland.jpg" alt="">
+          <div class="grass-night"></div>
+          <div class="grass-scrim"></div>
+        </div>
+        <svg class="sky-stars" id="stars" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMid slice"
+          aria-hidden="true"></svg>
+        <div class="moon"></div>
+
+        <div class="hero-copy hero-copy--day">
+          <h1 class="hero-title">Hi, I’m<br>Gyandeep Mishra</h1>
+          <p class="hero-role">Software Development &amp; Machine Learning Engineer</p>
+          <p class="hero-tagline">Building production Agentic RAG workflows, computer vision pipelines, and scalable
+            FastAPI backends.</p>
+          <div class="hero-actions">
+            <a class="btn btn--solid" href="#work">View my work</a>
+            <a class="btn btn--ghost" href="#contact">Contact me</a>
+          </div>
+        </div>
+        <div class="hero-copy hero-copy--night" aria-hidden="true" inert>
+          <h2 class="hero-title">Still shipping after dark.</h2>
+          <p class="hero-tagline">From 14-node LangGraph pipelines to multimodal deep learning &amp; document forensics.
+          </p>
+          <div class="hero-actions"><a class="btn btn--solid" href="#services">See what I do</a></div>
+        </div>
+
+        <div class="sky-cue"><span>Scroll</span><span class="sky-cue-line"></span></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="reveal about-card">
+          <div class="idcard" id="idcard" role="button" tabindex="0" aria-label="ID card, click to flip">
+            <div class="idcard-face idcard-front">
+              <img class="idcard-photo idcard-photo--img" src="assets/gyandeep.jpg" alt="Gyandeep Mishra">
+              <span class="idcard-name">Gyandeep Mishra</span>
+            </div>
+            <div class="idcard-face idcard-back">
+              <span class="idcard-label">Developer ID</span>
+              <span class="idcard-big">Gyandeep Mishra</span>
+              <dl class="idcard-fields">
+                <div>
+                  <dt>Role</dt>
+                  <dd>SDE &amp; ML Engineer</dd>
+                </div>
+                <div>
+                  <dt>Based in</dt>
+                  <dd>New Delhi, India</dd>
+                </div>
+                <div>
+                  <dt>Degree</dt>
+                  <dd>B.Tech ECE (8.46 CGPA)</dd>
+                </div>
+                <div>
+                  <dt>Current</dt>
+                  <dd>NeGD, MeitY</dd>
+                </div>
+              </dl>
+              <span class="idcard-email">gyanmishra1020@gmail.com</span>
+            </div>
+          </div>
+          <p class="play-hint play-hint--center">tap to flip</p>
+        </div>
+
+        <div class="reveal">
+          <span class="chip">Hello!</span>
+          <h2 class="section-title">A little <em>about me</em></h2>
+          <p class="section-lead about-scroll-text" id="aboutScrollText">I’m a Software Development and Machine Learning Engineer with a B.Tech in Electronics and Communication Engineering from SRM Institute of Science and Technology, Chennai (CGPA: 8.46/10). Currently, I’m working as a Technical Intern at the National e-Governance Division (NeGD), MeitY, where I work on multi-agent AI systems, LangGraph-based RAG architectures, document image-forensics pipelines, and large-scale data processing workflows. My technical interests include Generative AI, Agentic AI, Machine Learning, backend development, and building scalable, intelligent solutions to real-world problems.</p>
+          <ul class="badges">
+            <li class="chip-drag" style="--dot:#3776ab">Python</li>
+            <li class="chip-drag" style="--dot:#1c3c3c">LangGraph</li>
+            <li class="chip-drag" style="--dot:#009688">FastAPI</li>
+            <li class="chip-drag" style="--dot:#4169e1">PostgreSQL</li>
+            <li class="chip-drag" style="--dot:#005eb8">OpenSearch</li>
+            <li class="chip-drag" style="--dot:#ff9900">AWS Bedrock</li>
+            <li class="chip-drag" style="--dot:#5c3ee8">OpenCV</li>
+          </ul>
+          <ul class="facts">
+            <li>📍 New Delhi &amp; Chennai, India</li>
+            <li>🏫 SRM Institute of Science and Technology (8.46/10)</li>
+            <li>🏢 Technical Intern at NeGD, MeitY</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="chip">Services</span>
+          <h2 class="section-title">How I can <em>help</em></h2>
+          <p class="section-lead">From RAG architecture and LLM evaluation to computer vision and production Python
+            backends.</p>
+        </div>
+        <div class="svc">
+          <div class="svc-hot reveal">
+            <p class="svc-kicker">Things I can help you with</p>
+            <p class="svc-big">Think.<br>Design.<br>Build. <span>Ship.</span></p>
+            <a class="svc-cta" href="#contact">Start a conversation →</a>
+          </div>
+          <article class="svc-tile reveal"><span class="svc-icon">⌁</span>
+            <h3>Agentic RAG &amp; LLM Systems</h3>
+            <p>Multi-node LangGraph workflows, OpenSearch hybrid search, RRF, and RAGAS evaluation.</p>
+          </article>
+          <article class="svc-tile reveal"><span class="svc-icon">▯</span>
+            <h3>Backend &amp; Data Pipelines</h3>
+            <p>FastAPI, Flask, Pydantic, PostgreSQL, and automated data quality &amp; matching pipelines.</p>
+          </article>
+          <article class="svc-tile reveal"><span class="svc-icon">☁</span>
+            <h3>Computer Vision &amp; Forensics</h3>
+            <p>Transfer learning, YOLOv8, OpenCV image forensics (ELA, Copy-Move), and OCR.</p>
+          </article>
+        </div>
+        <ol class="steps">
+          <li class="step reveal"><span class="step-n">1</span>
+            <h3>Understand</h3>
+            <p>What problem, for whom, and what “done” looks like.</p>
+          </li>
+          <li class="step reveal"><span class="step-n">2</span>
+            <h3>Design</h3>
+            <p>Data model, APIs, and failure cases, on paper first.</p>
+          </li>
+          <li class="step reveal"><span class="step-n">3</span>
+            <h3>Build &amp; test</h3>
+            <p>Small, reviewable pieces with the hard paths covered.</p>
+          </li>
+          <li class="step reveal"><span class="step-n">4</span>
+            <h3>Ship &amp; monitor</h3>
+            <p>Deploy, watch it in production, and iterate.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ TOOLBOX ============ -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="chip">Toolbox</span>
+          <h2 class="section-title">What I <em>build with</em></h2>
+        </div>
+        <div class="bento">
+          <section class="bento-card bento-card--hot reveal">
+            <header><span class="bento-idx">01</span>
+              <h3 class="bento-name">AI &amp; ML Frameworks</h3>
+              <p class="bento-line">Agentic RAG, CV &amp; OCR</p>
+            </header>
+            <ul class="bento-tools">
+              <li style="--brand:#1c3c3c">LangGraph</li>
+              <li style="--brand:#22c55e">LangChain</li>
+              <li style="--brand:#5c3ee8">OpenCV</li>
+              <li style="--brand:#ff6f00">TensorFlow</li>
+            </ul>
+          </section>
+          <section class="bento-card reveal">
+            <header><span class="bento-idx">02</span>
+              <h3 class="bento-name">Backend &amp; APIs</h3>
+              <p class="bento-line">Typed services &amp; SSE</p>
+            </header>
+            <ul class="bento-tools">
+              <li style="--brand:#009688">FastAPI</li>
+              <li style="--brand:#3776ab">Python</li>
+              <li style="--brand:#3178c6">TypeScript</li>
+              <li style="--brand:#e92063">Pydantic</li>
+            </ul>
+          </section>
+          <section class="bento-card reveal">
+            <header><span class="bento-idx">03</span>
+              <h3 class="bento-name">Cloud &amp; AI Services</h3>
+              <p class="bento-line">Inference &amp; observability</p>
+            </header>
+            <ul class="bento-tools">
+              <li style="--brand:#ff9900">AWS Bedrock</li>
+              <li style="--brand:#0078d4">Azure OpenAI</li>
+              <li style="--brand:#6366f1">Langfuse</li>
+              <li style="--brand:#de5fe9">uv</li>
+            </ul>
+          </section>
+          <section class="bento-card reveal">
+            <header><span class="bento-idx">04</span>
+              <h3 class="bento-name">Data &amp; Databases</h3>
+              <p class="bento-line">Hybrid search &amp; evaluation</p>
+            </header>
+            <ul class="bento-tools">
+              <li style="--brand:#4169e1">PostgreSQL</li>
+              <li style="--brand:#005eb8">OpenSearch</li>
+              <li style="--brand:#150458">Pandas</li>
+              <li style="--brand:#47a248">MongoDB</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section work" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="chip">Selected work</span>
+          <h2 class="section-title">Things I’ve <em>built</em></h2>
+        </div>
+        <p class="play-hint">drag them around · tap to flip</p>
+        <div class="posters">
+          <article class="poster reveal" style="--glow:#2f81f7;--tilt:-1.2deg" role="button" tabindex="0"
+            aria-expanded="false" aria-label="Toggle details for Multimodal Lung Cancer Precision Treatment">
+            <div class="poster-flip">
+              <div class="poster-face">
+                <div><span class="poster-idx">01</span></div>
+                <div>
+                  <h3 class="poster-title">Lung Cancer Precision DL</h3>
+                  <p class="poster-tagline">Multimodal CT + clinical data fusion (IEEE Xplore, 2026)</p>
+                  <ul class="poster-chips poster-chips--spaced">
+                    <li>TensorFlow</li>
+                    <li>EfficientNetB0</li>
+                    <li>OpenCV</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="poster-face poster-back">
+                <span class="poster-idx">01 / IEEE Xplore 2026</span>
+                <h3 class="poster-title">Lung Cancer Precision DL</h3>
+                <p class="poster-desc">Built a multimodal deep learning framework integrating CT imaging and clinical
+                  patient data for lung cancer subtype classification, achieving 96.8% accuracy via feature-level fusion
+                  (outperforming 87.4% CT and 88.8% clinical models).</p>
+                <span class="poster-link">Published in IEEE Xplore →</span>
+              </div>
+            </div>
+          </article>
+          <article class="poster reveal" style="--glow:#22c55e;--tilt:1deg" role="button" tabindex="0"
+            aria-expanded="false" aria-label="Toggle details for Soil Moisture and Fertility Analysis">
+            <div class="poster-flip">
+              <div class="poster-face">
+                <div><span class="poster-idx">02</span></div>
+                <div>
+                  <h3 class="poster-title">IoT Soil Vision System</h3>
+                  <p class="poster-tagline">YOLOv8 + Arduino soil moisture &amp; fertility analysis</p>
+                  <ul class="poster-chips poster-chips--spaced">
+                    <li>YOLOv8</li>
+                    <li>Arduino</li>
+                    <li>Flask</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="poster-face poster-back">
+                <span class="poster-idx">02 / IoT + CV</span>
+                <h3 class="poster-title">IoT Soil Vision System</h3>
+                <p class="poster-desc">Built an IoT-enabled soil analysis system processing 500+ soil images daily with
+                  92% fertility detection and 88% moisture classification, reducing manual workload and water
+                  consumption by 20–25%.</p>
+                <span class="poster-link">Python · HTML · CSS →</span>
+              </div>
+            </div>
+          </article>
+          <article class="poster reveal" style="--glow:#f59e0b;--tilt:-.6deg" role="button" tabindex="0"
+            aria-expanded="false" aria-label="Toggle details for Drug Discovery Platform">
+            <div class="poster-flip">
+              <div class="poster-face">
+                <div><span class="poster-idx">03</span></div>
+                <div>
+                  <h3 class="poster-title">Drug Discovery Platform</h3>
+                  <p class="poster-tagline">End-to-end medicine tracking &amp; ML-powered drug discovery</p>
+                  <ul class="poster-chips poster-chips--spaced">
+                    <li>Python</li>
+                    <li>TensorFlow</li>
+                    <li>Streamlit</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="poster-face poster-back">
+                <span class="poster-idx">03 / ML &amp; Streamlit</span>
+                <h3 class="poster-title">Drug Discovery Platform</h3>
+                <p class="poster-desc">Built a centralized platform for end-to-end medicine supply chain tracking and
+                  intelligent generic/alternative drug search. Applied TensorFlow ML models on 10,000+ compounds,
+                  cutting analysis time by 40% and improving prediction efficiency by 30%.</p>
+                <span class="poster-link">Pandas · NumPy · Streamlit →</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="work-more reveal">
+          <a class="btn btn--red btn-more-projects" href="https://github.com/Atomic-Intence20" target="_blank" rel="noreferrer">
+            <span class="blink-dot" aria-hidden="true"></span>
+            More Projects ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TECHNICAL WRITING & INSIGHTS ============ -->
+    <section class="section" id="now">
+      <div class="container">
+        <div class="writing-head reveal">
+          <div>
+            <span class="chip">Technical Writing &amp; Insights</span>
+            <h2 class="section-title">Technical Writing &amp; <em>Insights</em></h2>
+            <p class="writing-subtitle">Exploring ideas, sharing knowledge, and documenting perspectives on emerging technologies.</p>
+            <p class="section-lead writing-desc">Technical articles and insights covering Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, software engineering, and emerging technologies.</p>
+          </div>
+          <a class="linkedin-all-link" href="https://www.linkedin.com/in/gyandeep-mishra/recent-activity/articles/" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+            View all articles on LinkedIn ↗
+          </a>
+        </div>
+        <div class="articles-grid" id="articlesGrid"></div>
+        <div class="pub-block reveal">
+          <h3 class="now-label"><span class="now-pulse"></span> Publications</h3>
+          <a class="repo pub-card" href="https://ieeexplore.ieee.org/document/11542133" target="_blank" rel="noreferrer">
+            <div class="pub-sheet" aria-hidden="true">
+              <div class="pub-sheet-head"><span>IEEE</span><small>Xplore · 2026</small></div>
+              <div class="pub-sheet-title">Multimodal Deep Learning-based Precision Treatment for Lung Cancer</div>
+              <div class="pub-sheet-cols">
+                <div>
+                  <span class="pub-ln pub-ln--h"></span>
+                  <span class="pub-ln"></span>
+                  <span class="pub-ln"></span>
+                  <span class="pub-ln pub-ln--s"></span>
+                </div>
+                <div>
+                  <div class="pub-sheet-fig">96.8%</div>
+                  <span class="pub-ln"></span>
+                  <span class="pub-ln pub-ln--s"></span>
+                </div>
+              </div>
+            </div>
+            <div class="pub-info">
+              <div class="pub-badges">
+                <span class="pub-ieee-badge">IEEE Xplore</span>
+                <span class="pub-venue">IEEE Conference Publication · 2026</span>
+              </div>
+              <span class="repo-name pub-title">Multimodal Deep Learning-based Precision Treatment for Lung Cancer</span>
+              <span class="repo-desc">Multimodal deep learning framework integrating CT imaging and clinical patient data via feature-level fusion, achieving 96.8% classification accuracy (outperforming 87.4% CT and 88.8% clinical models).</span>
+              <div class="pub-tags">
+                <span>96.8% Accuracy</span>
+                <span>CT + Clinical Fusion</span>
+                <span>Document #11542133</span>
+              </div>
+              <span class="pub-read">Read Paper on IEEE Xplore ↗</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="chip">Experience</span>
+          <h2 class="section-title">Where I’ve been <em>shipping</em></h2>
+        </div>
+        <ol class="tl" id="timeline">
+          <li class="tl-rail" aria-hidden="true"></li>
+          <li class="tl-item reveal">
+            <span class="tl-node">01</span>
+            <article class="tl-card">
+              <h3 class="tl-title">Technical Intern</h3>
+              <p class="tl-org">National e-Governance Division (NeGD), MeitY · New Delhi, India</p>
+              <span class="tl-period">July 2026 – Present</span>
+              <ul class="tl-bullets">
+                <li>Evaluated third-party AI pest &amp; disease APIs across <mark class="tl-metric">11,127 labelled
+                    records</mark>, achieving 87.46% pest and 84.53% disease Top-1 accuracy.</li>
+                <li>Enhanced a <mark class="tl-metric">14-node LangGraph RAG</mark> workflow with OpenSearch hybrid
+                  search and 1,500-char chunking in FastAPI.</li>
+                <li>Migrated QuantMind LLM inference from AWS Bedrock to NAUIP across 7 specialized agents, and built
+                  ELA &amp; Copy-Move forensics in a 10-module pipeline.</li>
+                <li>Processed <mark class="tl-metric">75,216 records</mark> across 16 columns for data quality auditing,
+                  record matching, and hybrid Rule-Based + LLM classification.</li>
+              </ul>
+            </article>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-node">02</span>
+            <article class="tl-card">
+              <h3 class="tl-title">Data Analytics Intern</h3>
+              <p class="tl-org">Deloitte · Remote</p>
+              <span class="tl-period">Jul 2025 – Aug 2025</span>
+              <ul class="tl-bullets">
+                <li>Completed Deloitte Data Analytics Job Simulation with hands-on tasks in forensic data analysis and
+                  investigative technology.</li>
+                <li>Applied business analytics to real-world case studies in enterprise consulting workflows.</li>
+              </ul>
+            </article>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-node">03</span>
+            <article class="tl-card">
+              <h3 class="tl-title">B.Tech in Electronics &amp; Communication Engineering</h3>
+              <p class="tl-org">SRM Institute of Science and Technology, Chennai</p>
+              <span class="tl-period">CGPA: 8.46 / 10</span>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ RÉSUMÉ ============ -->
+    <section class="section" id="resume">
+      <div class="container resume-grid">
+        <div class="reveal">
+          <span class="chip">Résumé</span>
+          <h2 class="section-title">The whole story, <em>on one page</em></h2>
+          <p class="section-lead">No fluff, no filler — just real systems shipped, hard problems solved, and a relentless
+            curiosity to build things that actually matter.</p>
+          <div class="resume-actions">
+            <a class="btn btn--red btn-resume-glow"
+              href="https://drive.google.com/file/d/1PGVPwPRe9fo1T4Lkx_LL9dQ160rZ1FVY/view?usp=sharing" target="_blank"
+              rel="noreferrer"><span>Download Résumé ↓</span></a>
+          </div>
+        </div>
+        <div class="resume-preview reveal" aria-hidden="true">
+          <h4>Gyandeep Mishra</h4>
+          <div class="line short"></div>
+          <div class="sec">Experience</div>
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line short"></div>
+          <div class="sec">Education</div>
+          <div class="line"></div>
+          <div class="line short"></div>
+          <div class="sec">Skills</div>
+          <div class="line"></div>
+          <div class="line short"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="contact-moon"></div>
+      <header class="reveal">
+        <h2 class="connect-title">Have an idea?</h2>
+        <p class="connect-sub">Let’s connect</p>
+      </header>
+      <div class="connect reveal">
+        <div class="connect-links">
+          <a class="tile tile--wide" href="mailto:gyanmishra1020@gmail.com"><span>gyanmishra1020@gmail.com — write to me
+              →</span></a>
+          <a class="tile" href="https://github.com/Atomic-Intence20" target="_blank"
+            rel="noreferrer"><span>GitHub</span></a>
+          <a class="tile" href="https://www.linkedin.com/in/gyandeep-mishra" target="_blank"
+            rel="noreferrer"><span>LinkedIn</span></a>
+        </div>
+        <div class="connect-info">
+          <div class="info-tile">
+            <time class="info-clock" id="clock">--:--:--</time>
+            <span class="info-sub">Local time · usually replies within a day</span>
+          </div>
+          <div class="info-tile">
+            <span class="info-sub info-place">New Delhi, India</span>
+            <span class="status"><i></i> Open to opportunities</span>
+          </div>
+        </div>
+      </div>
+      <figure class="quote reveal">
+        <blockquote>
+          <p>“Research is formalized curiosity. It is poking and prying with a purpose.”</p>
+        </blockquote>
+        <figcaption>— Zora Neale Hurston</figcaption>
+      </figure>
+      <footer class="footer"><span>© 2026 Gyandeep Mishra</span><span>New Delhi, India</span></footer>
+    </section>
+
+  </main>
+
+  <!-- ============ SCRIPTS ============ -->
+  <!-- Classic scripts keep the site working when opened directly from disk. -->
+  <script src="js/utils.js" defer></script>
+  <script src="js/drag.js" defer></script>
+  <script src="js/reveal.js?v=28" defer></script>
+  <script src="js/theme.js" defer></script>
+  <script src="js/hero.js?v=23" defer></script>
+  <script src="js/about.js?v=27" defer></script>
+  <script src="js/projects.js" defer></script>
+  <script src="js/timeline.js" defer></script>
+  <script src="js/articles-data.js?v=32" defer></script>
+  <script src="js/writing.js?v=32" defer></script>
+  <script src="js/clock.js" defer></script>
+  <script src="js/cursor.js?v=44" defer></script>
+</body>
+
+</html>

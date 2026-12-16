@@ -1,0 +1,200 @@
+/* ============================================================
+   Work — draggable, flippable project posters
+   ============================================================ */
+
+.work {
+  background: var(--paper-2);
+  position: relative;
+  overflow: hidden;
+}
+
+.posters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: clamp(14px, 1.8vw, 24px);
+}
+
+.poster {
+  position: relative;
+  width: calc((100% - 2 * clamp(14px, 1.8vw, 24px)) / 3);
+  aspect-ratio: 4 / 5;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+  transform: translate(var(--dx, 0), var(--dy, 0));
+  rotate: var(--tilt, 0deg);
+}
+
+.poster:nth-child(3n + 2) {
+  margin-top: 64px;
+}
+
+.poster.is-moving {
+  z-index: 5;
+}
+
+.poster-flip {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform .7s cubic-bezier(.3, 1.2, .5, 1);
+}
+
+.poster.is-flipped .poster-flip {
+  transform: rotateY(180deg);
+}
+
+.poster-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(18px, 2vw, 26px);
+  border-radius: 20px;
+  color: #fff;
+  background: linear-gradient(160deg, #1c1c1c, #0d0d0d);
+  backface-visibility: hidden;
+  overflow: hidden;
+  box-shadow: 0 34px 60px -32px #000000a6;
+}
+
+.poster-face::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 70% at 18% 0%, var(--glow) 0%, transparent 62%);
+  opacity: .9;
+}
+
+.poster-face > * {
+  position: relative;
+}
+
+.poster-back {
+  transform: rotateY(180deg);
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.poster-idx {
+  font-family: var(--display);
+  opacity: .6;
+  font-size: 1.4rem;
+}
+
+.poster-title {
+  font-family: var(--display);
+  font-size: clamp(1.7rem, 3vw, 2.6rem);
+  font-weight: 400;
+  line-height: .95;
+  text-transform: uppercase;
+}
+
+.poster-back .poster-title {
+  font-size: 1.8rem;
+}
+
+.poster-tagline {
+  margin-top: 10px;
+  color: #ffffffbf;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
+.poster-desc {
+  color: #ffffffd1;
+  font-size: .88rem;
+  line-height: 1.55;
+}
+
+.poster-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: .74rem;
+}
+
+.poster-chips--spaced {
+  margin-top: 14px;
+}
+
+.poster-chips li {
+  padding: 4px 10px;
+  border: 1px solid #ffffff38;
+  border-radius: 999px;
+}
+
+.poster-link {
+  margin-top: auto;
+  color: var(--glow);
+  font-weight: 700;
+}
+
+.work-more {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 32px;
+}
+
+.btn-more-projects {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  animation: morePulse 1.6s ease-in-out infinite;
+}
+
+.btn-more-projects .blink-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #fde047;
+  box-shadow: 0 0 8px #fde047;
+  animation: dotBlink 1.1s ease-in-out infinite;
+}
+
+@keyframes morePulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--red) 55%, transparent);
+    transform: translateY(0);
+  }
+  50% {
+    box-shadow: 0 0 0 10px color-mix(in srgb, var(--red) 0%, transparent);
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes dotBlink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .2;
+  }
+}
+
+@media (max-width: 900px) {
+  .poster {
+    width: calc((100% - clamp(14px, 1.8vw, 24px)) / 2);
+  }
+
+  .poster:nth-child(3n + 2) {
+    margin-top: 64px;
+  }
+}
+
+@media (max-width: 480px) {
+  .poster {
+    width: 100%;
+  }
+
+  .poster:nth-child(3n + 2) {
+    margin-top: 0;
+  }
+}

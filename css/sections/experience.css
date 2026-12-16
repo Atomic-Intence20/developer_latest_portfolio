@@ -1,0 +1,141 @@
+/* ============================================================
+   Experience — alternating timeline with scroll progress
+   ============================================================ */
+
+.tl {
+  --tp: 0;
+  position: relative;
+  display: grid;
+  gap: clamp(18px, 2.5vw, 28px);
+  padding: 8px 0;
+  margin: 0;
+  list-style: none;
+}
+
+.tl-rail {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  translate: -50%;
+  background: var(--line);
+}
+
+.tl-rail::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: calc(var(--tp) * 100%);
+  background: linear-gradient(var(--red), #ff8a3d);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--red) 60%, transparent);
+}
+
+.tl-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.tl-card {
+  grid-column: 1;
+  margin-right: clamp(34px, 4.5vw, 56px);
+  padding: clamp(18px, 2.4vw, 26px);
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+
+.tl-item:nth-child(odd) .tl-card {
+  grid-column: 2;
+  margin: 0 0 0 clamp(34px, 4.5vw, 56px);
+}
+
+.tl-node {
+  position: absolute;
+  top: 26px;
+  left: 50%;
+  translate: -50%;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--paper);
+  border: 2px solid var(--line);
+  color: var(--ink-soft);
+  font-family: var(--display);
+  z-index: 1;
+}
+
+.tl-item.in .tl-node {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+
+.tl-title {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.tl-org {
+  margin-top: 2px;
+  color: var(--red);
+  font-weight: 700;
+  font-size: .92rem;
+}
+
+.tl-period {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: .76rem;
+  font-weight: 700;
+}
+
+.tl-bullets {
+  margin: 14px 0 0;
+  padding-left: 18px;
+  color: var(--ink-soft);
+  font-size: .93rem;
+  line-height: 1.55;
+}
+
+.tl-bullets li + li {
+  margin-top: 6px;
+}
+
+.tl-metric {
+  background: color-mix(in srgb, var(--red) 12%, transparent);
+  color: var(--ink);
+  padding: 0 4px;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+@media (max-width: 860px) {
+  .tl-rail {
+    left: 22px;
+  }
+
+  .tl-item {
+    grid-template-columns: 1fr;
+  }
+
+  .tl-card,
+  .tl-item:nth-child(odd) .tl-card {
+    grid-column: 1;
+    margin: 0 0 0 52px;
+  }
+
+  .tl-node {
+    left: 22px;
+    width: 36px;
+    height: 36px;
+    top: 22px;
+  }
+}

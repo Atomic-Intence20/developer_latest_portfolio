@@ -1,0 +1,201 @@
+/* ============================================================
+   Components — navigation, buttons, floating helper robot
+   ============================================================ */
+
+/* ---------- NAV ---------- */
+.nav {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px var(--edge);
+  color: #fff;
+  transition: background .3s, color .3s, box-shadow .3s;
+}
+
+.nav--solid {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--paper) 86%, transparent);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 var(--line);
+}
+
+.nav-logo {
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: -.02em;
+}
+
+.nav-logo span {
+  color: currentColor;
+}
+
+.nav--solid .nav-logo span {
+  color: var(--red);
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  font-size: .92rem;
+  font-weight: 500;
+}
+
+.nav-links a {
+  opacity: .85;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+}
+
+.nav-end {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-cta {
+  background: #fff;
+  color: var(--red);
+  border-radius: 999px;
+  padding: 9px 18px;
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.nav--solid .nav-cta {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.theme-toggle {
+  width: 38px;
+  height: 38px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.theme-toggle svg {
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 720px) {
+  .nav-links {
+    display: none;
+  }
+}
+
+/* ---------- BUTTONS ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 14px 24px;
+  font-size: .98rem;
+  font-weight: 700;
+  transition: transform .2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn--solid {
+  background: #fff;
+  color: var(--red);
+}
+
+.btn--ghost {
+  color: #fff;
+  border: 1.5px solid #ffffffb3;
+  background: #96081447;
+  backdrop-filter: blur(6px);
+}
+
+.btn--red {
+  background: var(--red);
+  color: #fff;
+}
+
+.btn--line {
+  border: 1.5px solid var(--ink);
+  color: var(--ink);
+}
+
+/* ---------- ROBOT HELPER ---------- */
+.robot {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 45;
+  width: 90px;
+  height: 90px;
+  border: 0;
+  background: none;
+  padding: 0;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  transform: translate(
+    var(--robot-x, calc(100vw - 114px)),
+    var(--robot-y, calc(100vh - 114px))
+  );
+}
+
+.robot.is-dragging {
+  cursor: grabbing;
+}
+
+.robot-body {
+  width: 100%;
+  height: 100%;
+  animation: bob 3s ease-in-out infinite;
+}
+
+@keyframes bob {
+  50% {
+    translate: 0 -4px;
+  }
+}
+
+.robot-eye {
+  fill: #5ee7ff;
+}
+
+.robot-bubble {
+  position: absolute;
+  right: 100%;
+  top: 14px;
+  margin-right: 8px;
+  padding: 7px 12px;
+  border-radius: 14px 14px 4px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: .76rem;
+  font-weight: 700;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s;
+}
+
+.robot.is-talking .robot-bubble {
+  opacity: 1;
+}
+
+@media (max-width: 720px) {
+  .robot {
+    width: 66px;
+    height: 66px;
+  }
+}

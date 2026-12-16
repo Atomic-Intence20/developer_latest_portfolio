@@ -1,0 +1,215 @@
+/* ============================================================
+   Contact — night panel, link tiles, live clock, footer
+   ============================================================ */
+
+.contact {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(70px, 10vw, 120px) var(--edge) 32px;
+  text-align: center;
+  color: #fff;
+  background: radial-gradient(ellipse 70% 50% at 80% 10%, #17163a 0%, var(--night) 60%);
+}
+
+.contact-moon {
+  position: absolute;
+  top: 6%;
+  right: 8%;
+  width: clamp(70px, 9vw, 130px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 36%, #fffdf6 0%, var(--moon) 55%, #d8d1bd 100%);
+  box-shadow: 0 0 60px 14px #c8d2ff38;
+}
+
+.connect-title {
+  font-family: var(--display);
+  font-size: clamp(3.4rem, 10vw, 8rem);
+  font-weight: 400;
+  line-height: .9;
+  text-transform: uppercase;
+  background: linear-gradient(#fff 30%, #c4c1f5 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.connect-sub {
+  margin-top: 10px;
+  color: #ffd27a;
+  font-size: clamp(1rem, 2vw, 1.4rem);
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+}
+
+.connect {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: min(980px, 100%);
+  margin: clamp(32px, 5vw, 56px) auto 0;
+  border-radius: 28px;
+  border: 1px solid #ffffff1a;
+  background: #13132a;
+  overflow: hidden;
+  text-align: left;
+}
+
+.connect-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-right: 1px solid #ffffff1a;
+}
+
+.tile {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 120px;
+  padding: 18px;
+  text-align: center;
+  border-bottom: 1px solid #ffffff1a;
+  font-weight: 700;
+  overflow: hidden;
+  transition: color .35s;
+}
+
+.tile--wide {
+  grid-column: 1 / -1;
+}
+
+.tile::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #f4efe3;
+  transform: translateX(-101%);
+  transition: transform .5s cubic-bezier(.7, 0, .2, 1);
+}
+
+.tile:hover {
+  color: #0b0b17;
+}
+
+.tile:hover::before {
+  transform: translateX(0);
+}
+
+.tile span {
+  position: relative;
+  z-index: 1;
+}
+
+.connect-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.info-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 22px 16px;
+  text-align: center;
+}
+
+.info-tile + .info-tile {
+  border-left: 1px solid #ffffff1a;
+}
+
+.info-clock {
+  font-family: var(--display);
+  font-size: 1.7rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.info-sub {
+  opacity: .7;
+  font-size: .8rem;
+}
+
+.info-place {
+  font-size: 1rem;
+  font-weight: 700;
+  opacity: 1;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+
+.status i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4ade80;
+  animation: pulse 2s infinite;
+}
+
+.quote {
+  width: min(760px, 100%);
+  margin: clamp(56px, 8vw, 96px) auto 0;
+}
+
+.quote blockquote {
+  margin: 0;
+}
+
+.quote p {
+  font-size: clamp(1.5rem, 3.6vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -.03em;
+  color: #f3efe6;
+}
+
+.quote figcaption {
+  margin-top: 14px;
+  color: #ece9f799;
+  font-size: .86rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 40px;
+  color: #ffffff8c;
+  font-size: .85rem;
+}
+
+@media (max-width: 860px) {
+  .connect {
+    grid-template-columns: 1fr;
+  }
+
+  .connect-links {
+    border-right: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .connect-links,
+  .connect-info {
+    grid-template-columns: 1fr;
+  }
+
+  .info-tile + .info-tile {
+    border-left: 0;
+    border-top: 1px solid #ffffff1a;
+  }
+}

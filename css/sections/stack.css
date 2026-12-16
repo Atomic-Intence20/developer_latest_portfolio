@@ -1,0 +1,98 @@
+/* ============================================================
+   Toolbox — bento grid of tools grouped by discipline
+   ============================================================ */
+
+.bento {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 1fr;
+  gap: 18px;
+}
+
+.bento-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: clamp(20px, 2.4vw, 28px);
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+
+.bento-card--hot {
+  grid-row: span 2;
+  color: #fff;
+  border-color: var(--red);
+  background: radial-gradient(90% 60% at 20% 0%, var(--red-hi) 0%, transparent 70%), var(--red);
+}
+
+.bento-idx {
+  font-family: var(--display);
+  color: var(--red);
+  font-size: 1.1rem;
+}
+
+.bento-card--hot .bento-idx {
+  color: #ffffffb3;
+}
+
+.bento-name {
+  font-family: var(--display);
+  font-size: 2.2rem;
+  text-transform: uppercase;
+  line-height: .95;
+}
+
+.bento-line {
+  margin-top: 6px;
+  color: var(--ink-soft);
+  font-size: .88rem;
+}
+
+.bento-card--hot .bento-line {
+  color: #ffffffd1;
+}
+
+.bento-tools {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: auto 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bento-tools li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--ink) 5%, transparent);
+  font-size: .86rem;
+  font-weight: 700;
+}
+
+.bento-tools li::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--brand, var(--red));
+}
+
+@media (max-width: 980px) {
+  .bento {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .bento-card--hot {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .bento {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "developer-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A single-page developer portfolio built with HTML, CSS, and vanilla JavaScript.",
+  "scripts": {
+    "dev": "serve . -l 5173",
+    "start": "serve . -l 5173"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
