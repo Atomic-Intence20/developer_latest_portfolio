@@ -41,7 +41,7 @@
     const coverWrap = createEl('a', 'article-cover');
     coverWrap.href = article.url;
     coverWrap.target = '_blank';
-    coverWrap.rel = 'noreferrer';
+    coverWrap.rel = 'noopener noreferrer';
     coverWrap.setAttribute('aria-label', `Read ${article.title} on LinkedIn`);
 
     if (article.cover) {
@@ -78,7 +78,7 @@
     const titleLink = createEl('a', '', article.title);
     titleLink.href = article.url;
     titleLink.target = '_blank';
-    titleLink.rel = 'noreferrer';
+    titleLink.rel = 'noopener noreferrer';
     title.appendChild(titleLink);
     body.appendChild(title);
 
@@ -98,7 +98,7 @@
     const readLink = createEl('a', 'article-read', 'Read Article ↗');
     readLink.href = article.url;
     readLink.target = '_blank';
-    readLink.rel = 'noreferrer';
+    readLink.rel = 'noopener noreferrer';
     footer.appendChild(readLink);
     body.appendChild(footer);
 
